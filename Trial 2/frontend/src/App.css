@@ -1,0 +1,50 @@
+/* Background Styling - World's No. 1 Aesthetic */
+body {
+  margin: 0;
+  padding: 0;
+  width:100%;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  color: #1a1a1a;
+  overflow-x: hidden;
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 20%, #4b79a1 40%, #6b7280 60%, #a3bffa 80%, #b3c0d1 100%);
+  background-size: 200% 200%;
+  animation: gradientShift 15s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 0%; }
+  50% { background-position: 100% 100%; }
+  100% { background-position: 0% 0%; }
+}
+
+.App {
+  min-height: 100vh;
+  width: 100%;
+  padding: 50px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items:center;
+  justify-content: flex-start;  /* ✅ content top पासून सुरू होईल */
+  position: relative;           /* ✅ absolute काढून relative ठेवा */
+  overflow-x: hidden;           /* ✅ scroll horizontal नको */
+}
+
+
+.App::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0) 70%);
+  animation: radialPulse 10s ease-in-out infinite;
+  z-index: -1;
+}
+
+@keyframes radialPulse {
+  0% { transform: scale(0.5); opacity: 0.5; }
+  50% { transform: scale(1.2); opacity: 0.2; }
+  100% { transform: scale(0.5); opacity: 0.5; }
+}

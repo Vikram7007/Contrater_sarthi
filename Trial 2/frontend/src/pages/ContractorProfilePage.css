@@ -1,0 +1,348 @@
+/* Global Reset and Base Styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: 'Roboto', sans-serif;
+  color: #333333;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  background-size: 200% 200%;
+  animation: softGradient 12s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+@keyframes softGradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Contractor Profile Container */
+.contractor-profile {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  position: relative;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contractor-profile:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Card Container */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 15px;
+}
+
+/* MLA Card Styling */
+.mla-card {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.mla-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Profile Photo */
+.profile-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #4a90e2;
+  box-shadow: 0 5px 15px rgba(74, 144, 226, 0.3);
+  transition: transform 0.3s ease;
+  margin: 0 auto;
+  display: block;
+}
+
+.contractor-profile:hover .profile-photo {
+  transform: scale(1.05);
+}
+
+/* Typography */
+h2 {
+  font-size: 2em;
+  font-weight: 700;
+  color: #333333;
+  margin: 15px 0;
+  letter-spacing: 1px;
+}
+
+.mla-verified {
+  background: #4a90e2;
+  color: #ffffff;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 0.8em;
+  font-weight: 600;
+  text-transform: uppercase;
+  box-shadow: 0 3px 10px rgba(74, 144, 226, 0.3);
+  margin-left: 10px;
+  animation: gentlePulse 2s ease infinite;
+}
+
+@keyframes gentlePulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+  100% { transform: scale(1); }
+}
+
+.role {
+  font-size: 1.2em;
+  font-weight: 500;
+  color: #555555;
+  margin: 10px 0;
+}
+
+p, ul {
+  font-size: 1em;
+  color: #666666;
+  line-height: 1.6;
+  margin: 15px 0;
+}
+
+h3 {
+  font-size: 1.5em;
+  font-weight: 600;
+  color: #333333;
+  margin: 20px 0 10px;
+}
+
+/* Calendar */
+.calendar {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  margin: 15px auto;
+  width: 100%;
+  font-size: 1em;
+  color: #555555;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.call-btn, .message-btn, .book-btn {
+  flex: 1;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 25px;
+  font-size: 0.9em;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  max-width: 150px;
+}
+
+.call-btn {
+  background: #e74c3c;
+  color: #ffffff;
+}
+
+.call-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(231, 76, 60, 0.4);
+}
+
+.message-btn {
+  background: #4a90e2;
+  color: #ffffff;
+}
+
+.message-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(74, 144, 226, 0.4);
+}
+
+.book-btn {
+  background: #2ecc71;
+  color: #ffffff;
+}
+
+.book-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(46, 204, 113, 0.4);
+}
+
+/* Booking Section */
+.booking-card {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.step {
+  font-size: 1.2em;
+  font-weight: 500;
+  color: #4a90e2;
+  margin: 10px 0;
+}
+
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.form-group label {
+  font-size: 1em;
+  font-weight: 500;
+  color: #333333;
+  margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 10px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1em;
+  color: #333333;
+  background: #f8f9fa;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #4a90e2;
+  box-shadow: 0 0 5px rgba(74, 144, 226, 0.3);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.submit-btn {
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  background: #2ecc71;
+  color: #ffffff;
+  font-size: 1em;
+  font-weight: 600;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.submit-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(46, 204, 113, 0.4);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .contractor-profile {
+    max-width: 90%;
+    padding: 20px;
+    margin: 20px auto;
+  }
+
+  .card-container {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .profile-photo {
+    width: 100px;
+    height: 100px;
+    border-width: 4px;
+  }
+
+  h2 {
+    font-size: 1.8em;
+  }
+
+  .role {
+    font-size: 1.1em;
+  }
+
+  p, ul {
+    font-size: 0.9em;
+  }
+
+  h3 {
+    font-size: 1.4em;
+  }
+
+  .buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .call-btn, .message-btn, .book-btn, .submit-btn {
+    padding: 10px;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .contractor-profile {
+    padding: 15px;
+  }
+
+  .profile-photo {
+    width: 80px;
+    height: 80px;
+  }
+
+  h2 {
+    font-size: 1.5em;
+  }
+
+  h3 {
+    font-size: 1.2em;
+  }
+
+  p, ul {
+    font-size: 0.85em;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    font-size: 0.9em;
+  }
+}
