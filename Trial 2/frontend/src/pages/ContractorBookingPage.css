@@ -1,0 +1,337 @@
+/* =============== GOD LEVEL 2025 PREMIUM DESIGN =============== */
+
+* { 
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; 
+}
+
+body {
+  background: linear-gradient(135deg, #0f0c29 0%, #302b63 45%, #24243e 100%);
+  min-height: 100vh;
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  color: #e0e0e0;
+  overflow-x: hidden;
+}
+
+.contractor-booking-master {
+  padding: 60px 20px;
+  min-height: 100vh;
+  width:100vw;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  /* background: url('https://images.unsplash.com/photo-1557682250-33bd709cbe85?w=2000&q=80') center/cover no-repeat fixed; */
+  background-blend-mode: overlay;
+}
+
+/* Main Grid – Wider & Luxurious */
+.contractor-booking-page {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 40px;
+  max-width: 1600px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Ultra Premium Glassmorphic Cards */
+.contractor-details-card,
+.booking-card {
+  background: rgba(20, 20, 40, 0.65);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-radius: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 
+    0 25px 60px rgba(0, 0, 0, 0.5),
+    0 0 40px rgba(100, 150, 255, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+  transition: all 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.contractor-details-card:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 40px 80px rgba(0, 0, 0, 0.6), 0 0 50px rgba(46, 204, 113, 0.3);
+}
+
+/* Header – Fixed & Stunning */
+.contractor-header {
+  padding: 50px 50px 30px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  background: linear-gradient(120deg, rgba(46, 204, 113, 0.25) 0%, transparent 70%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.photo-wrapper {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.contractor-photo {
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 8px solid rgba(46, 204, 113, 0.6);
+  box-shadow: 0 15px 40px rgba(46, 204, 113, 0.4);
+  transition: all 0.5s ease;
+}
+
+.contractor-details-card:hover .contractor-photo {
+  transform: scale(1.1) rotate(5deg);
+  border-color: #2ecc71;
+  box-shadow: 0 20px 50px rgba(46, 204, 113, 0.6);
+}
+
+.online-pulse {
+  position: absolute;
+  bottom: 18px;
+  right: 8px;
+  width: 32px;
+  height: 32px;
+  background: #2ecc71;
+  border: 5px solid #0f0c29;
+  border-radius: 50%;
+  box-shadow: 0 0 0 0 rgba(46, 204, 113, 0.7);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(46, 204, 113, 0.7); }
+  70% { box-shadow: 0 0 0 15px rgba(46, 204, 113, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(46, 204, 113, 0); }
+}
+
+/* Name & Badges */
+.contractor-name {
+  font-size: 3rem;
+  font-weight: 900;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 10px;
+  letter-spacing: -1px;
+  text-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+.verified-badge {
+  background: linear-gradient(135deg, #2ecc71, #27ae60);
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 8px 25px rgba(46, 204, 113, 0.5);
+}
+
+.verified-badge svg { 
+  width: 22px; 
+  height: 22px; 
+}
+
+.contractor-role {
+  font-size: 1.5rem;
+  color: #bdc3c7;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+.rating-price-row {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-top: 16px;
+}
+
+.rating-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(46, 204, 113, 0.2);
+  padding: 12px 20px;
+  border-radius: 50px;
+  border: 1px solid rgba(46, 204, 113, 0.4);
+}
+
+.stars { 
+  font-size: 1.8rem; 
+  color: #f1c40f; 
+}
+.rating-value { 
+  font-size: 1.6rem; 
+  font-weight: 800; 
+  color: #2ecc71; 
+}
+.reviews { 
+  color: #95a5a6; 
+  font-size: 1rem; 
+}
+
+.price-tag {
+  background: linear-gradient(135deg, #2ecc71, #27ae60);
+  color: white;
+  padding: 14px 28px;
+  border-radius: 50px;
+  font-size: 1.3rem;
+  font-weight: 800;
+  box-shadow: 0 10px 30px rgba(46, 204, 113, 0.5);
+}
+
+/* Body Content */
+.contractor-body {
+  padding: 40px 50px;
+}
+
+.description {
+  font-size: 1.2rem;
+  line-height: 1.7;
+  color: #d0d0d0;
+  margin-bottom: 30px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin: 30px 0;
+}
+
+.info-item strong {
+  color: #2ecc71;
+  font-size: 1.1rem;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.highlight {
+  font-size: 1.6rem;
+  color: #fff;
+  font-weight: 700;
+}
+
+.certifications {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 30px 0;
+}
+
+.cert-badge {
+  background: rgba(46, 204, 113, 0.25);
+  color: #2ecc71;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-weight: 600;
+  border: 1px solid rgba(46, 204, 113, 0.5);
+  font-size: 0.95rem;
+}
+
+.services-section h3,
+.availability-section h3 {
+  font-size: 1.8rem;
+  color: #fff;
+  margin: 35px 0 20px;
+  position: relative;
+  padding-bottom: 12px;
+}
+
+.services-section h3::after,
+.availability-section h3::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 80px;
+  height: 5px;
+  background: linear-gradient(90deg, #2ecc71, transparent);
+  border-radius: 3px;
+}
+
+.services-list,
+.availability-list {
+  display: grid;
+  gap: 16px;
+}
+
+.service-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 24px;
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: all 0.4s ease;
+  font-size: 1.1rem;
+}
+
+.service-item:hover {
+  background: rgba(46, 204, 113, 0.2);
+  border-color: #2ecc71;
+  transform: translateX(12px);
+  box-shadow: 0 10px 25px rgba(46, 204, 113, 0.2);
+}
+
+.service-price {
+  color: #2ecc71;
+  font-weight: 800;
+  font-size: 1.2rem;
+}
+
+/* Booking Card */
+.booking-card {
+  position: sticky;
+  top: 40px;
+  max-width: 520px;
+  align-self: start;
+  border-radius: 32px;
+  overflow: hidden;
+}
+
+.booking-header {
+  padding: 40px 40px 25px;
+  text-align: center;
+  background: linear-gradient(to bottom, rgba(46, 204, 113, 0.2), transparent);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.booking-header h2 {
+  font-size: 2.4rem;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.booking-header p {
+  font-size: 1.1rem;
+  color: #bdc3c7;
+}
+
+/* Responsive */
+@media (max-width: 1150px) {
+  .contractor-booking-page {
+    grid-template-columns: 1fr;
+    max-width: 900px;
+  }
+  .booking-card { 
+    position: static; 
+    max-width: 100%; 
+  }
+}
+
+@media (max-width: 768px) {
+  .contractor-header {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px 20px;
+    gap: 20px;
+  }
+  .contractor-name { font-size: 2.4rem; }
+  .contractor-photo { width: 150px; height: 150px; }
+  .contractor-body { padding: 30px 20px; }
+}
